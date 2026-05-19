@@ -1,0 +1,81 @@
+h1 {
+    padding: 0px;
+    margin: 2px;
+    font-size: x-large;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.button {
+    font-size: medium;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --bg-color: #e0e0e0;
+    /* Light shadow: top-left */
+    --light-shadow: #ffffff;
+    /* Dark shadow: bottom-right */
+    --dark-shadow: #bebebe;
+    /* Soft radius */
+    --radius: 20px;
+}
+
+body {
+    background-color: var(--bg-color);
+    display: inline;
+    /* display: flex; */
+    /* justify-content: top;
+    align-items: normal; */
+    min-height: 100vh;
+}
+
+.neu-button {
+    width: 150px;
+    margin: 14px;
+    height: 50px;
+    background-color: #e0e0e0;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: normal;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #444;
+    transition: all 0.2s ease-in-out;
+
+    /* The core Neumorphic shadows */
+    /* Top-left: light highlight | Bottom-right: dark shadow */
+    box-shadow:
+        9px 9px 16px #bebebe,
+        -9px -9px 16px #ffffff;
+}
+
+/* Hover State: Adds a subtle scale or color shift */
+.neu-button:hover {
+    box-shadow:
+        12px 12px 20px #b8b8b8,
+        -12px -12px 20px #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Active/Pressed State: Reverses the shadows to 'inset' */
+.neu-button:active {
+    box-shadow:
+        inset 6px 6px 12px #bebebe,
+        inset -6px -6px 12px #ffffff;
+    transform: translateY(0);
+}
+
+/* Optional: Focus state for accessibility */
+.neu-button:focus {
+    outline: none;
+    border: 0px solid #a0a0a0;
+}
